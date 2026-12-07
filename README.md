@@ -2,7 +2,7 @@
 
 <img src="assets/talking_robot.gif" alt="Animated robot speaking Bangla text, ShobdoDrishti AI text-to-speech demo" width="480"/>
 
-# 🔊 ShobdoDrishti AI — Bangla Text-to-Speech (Module A)
+# 🔊 ShobdoDrishti AI - Bangla Text-to-Speech (Module A)
 
 ### Bangla TTS for visually impaired people: turn scene descriptions into natural spoken Bangla
 
